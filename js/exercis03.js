@@ -68,7 +68,7 @@ function sumInput() {
 
         number = Number(answear);
 
-        if (!(number >= 0 || number < 0)) {
+        if (isNaN(number)) {
             break;
         }
 
@@ -91,7 +91,9 @@ console.log(sumInput());
 // Видаліть перший елемент масиву та покажіть його. Вставте Rap та Reggae на початок масиву.
 let styles =['Jazz', 'Blues'];
 styles.push('Rock-n-Roll');
-styles[1] = 'Classics';
+
+let middleElement = Math.floor(styles.length / 2);
+styles[middleElement] = 'Classics';
 
 
 
